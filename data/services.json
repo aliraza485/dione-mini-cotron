@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cotronai",
+    "title": "CotronAI (Conversational AI)",
+    "content": "CotronAI is Dione Software's flagship conversational AI solution. It provides AI-powered chatbots and assistants that resolve client queries accurately, integrate directly with CRMs and calendars, and keep data end-to-end encrypted."
+  },
+  {
+    "id": "automation",
+    "title": "Business Process Automation",
+    "content": "Dione Software builds custom business process automation tools in partnership with SPS. Key capabilities include employee recognition systems, automatic data entry and CRM syncing, and real-time inventory tracking."
+  },
+  {
+    "id": "drone_ai",
+    "title": "Drone-AI & Computer Vision",
+    "content": "Dione Software delivers aerial intelligence and autonomous inspection solutions powered by computer vision and AI for real-world monitoring and analytics."
+  },
+  {
+    "id": "web_dev",
+    "title": "Web Development",
+    "content": "Dione Software develops scalable custom web platforms using WordPress, PHP, and React—built from scratch rather than off-the-shelf templates."
+  },
+  {
+    "id": "design",
+    "title": "Graphic Design",
+    "content": "Dione Software offers brand identity and product design services tailored to scale with growing businesses."
+  },
+  {
+    "id": "company_info",
+    "title": "Company Info, Location & Hours",
+    "content": "Dione Software has been part of BIIT since 2019. Office location: BIIT, 6th Road, Satellite Town, near MTBC, Rawalpindi, Pakistan. Working hours: Monday through Friday, 9:00 AM to 5:00 PM."
+  }
+]
